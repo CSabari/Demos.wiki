@@ -20,3 +20,5 @@ https://www.appcoda.com/tag/sqlite/
 https://shrikar.com/core-data-swift-tutorial/
 https://shrikar.com/core-data-stack-save-and-fetch-entities/
 
+**JSON LargeImage Store in CoreData and Load Table**
+https://github.com/jamesrochabrun/CoreDataTutorialPart1Final
