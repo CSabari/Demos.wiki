@@ -1,5 +1,5 @@
 
-**JSON Load Image**
+**JSON Load Image in Tableview**
 
 https://github.com/SheldonWangRJT/iOS-JSON-Downloading-Demo
 
