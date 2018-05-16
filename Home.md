@@ -22,3 +22,4 @@ https://shrikar.com/core-data-stack-save-and-fetch-entities/
 
 **JSON LargeImage Store in CoreData and Load Table**
 https://github.com/jamesrochabrun/CoreDataTutorialPart1Final
+https://medium.com/@jamesrochabrun/parsing-json-response-and-save-it-in-coredata-step-by-step-fb58fc6ce16f
