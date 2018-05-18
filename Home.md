@@ -1,25 +1,35 @@
 **JSON Load Image in Tableview(JSON)**
+
 https://github.com/SheldonWangRJT/iOS-JSON-Downloading-Demo
 
 **Custom Delegate**
+
 https://medium.com/@jamesrochabrun/implementing-delegates-in-swift-step-by-step-d3211cbac3ef
 
 **Swift with SQLite**
+
 https://www.simplifiedios.net/swift-sqlite-tutorial/
 
 **Alamofire & SwiftyJSON with Swift(JSON)**
+
 http://ashishkakkad.com/2015/10/how-to-use-alamofire-and-swiftyjson-with-swift/
 
 **Swift with Ziff JSON(JSON)**
+
 https://www.simplifiedios.net/swift-json-tutorial/
 
 **SQLite with Objective C**
+
 https://www.appcoda.com/tag/sqlite/
 
 **Coredata SWift**
+
 https://shrikar.com/core-data-swift-tutorial/
+
 https://shrikar.com/core-data-stack-save-and-fetch-entities/
 
 **JSON LargeImage Store in CoreData and Load Table**
+
 https://github.com/jamesrochabrun/CoreDataTutorialPart1Final
+
 https://medium.com/@jamesrochabrun/parsing-json-response-and-save-it-in-coredata-step-by-step-fb58fc6ce16f
