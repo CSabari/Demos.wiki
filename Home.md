@@ -50,3 +50,7 @@ https://medium.com/@jamesrochabrun/parsing-json-response-and-save-it-in-coredata
 https://www.appcoda.com/uialertcontroller-swift-closures-enum/
 
 https://stackoverflow.com/questions/25511945/swift-alert-view-ios8-with-ok-and-cancel-button-which-button-tapped
+
+**Contact Page**
+
+https://www.dropbox.com/s/m3qj4oqutgf42tq/Coredatatutor.zip?dl=0
