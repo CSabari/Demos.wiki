@@ -1,6 +1,8 @@
 **iOS 7 Core Data Forms Store and Find**
 
-https://www.techotopia.com/index.php/An_iOS_7_Core_Data_Tutorial
+Swift: https://www.techotopia.com/index.php/An_iOS_8_Swift_Core_Data_Tutorial
+
+Objective C: https://www.techotopia.com/index.php/An_iOS_7_Core_Data_Tutorial
 
 **JSON Load Image in Tableview(JSON)**
 
