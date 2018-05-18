@@ -1,3 +1,7 @@
+**JSON**
+
+https://www.quickbytes.io/tutorials/introduction-to-json-and-codable-in-swift-4
+
 **Tableview with Coredata**
 
 https://www.techotopia.com/index.php/An_iOS_8_Swift_Core_Data_Tutorial 
