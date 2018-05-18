@@ -45,15 +45,3 @@ https://medium.com/@jamesrochabrun/parsing-json-response-and-save-it-in-coredata
 https://www.appcoda.com/uialertcontroller-swift-closures-enum/
 
 https://stackoverflow.com/questions/25511945/swift-alert-view-ios8-with-ok-and-cancel-button-which-button-tapped
-
-**Popview Controller**
-
-if movetoroot { 
-
-    self.navigationController?.popToRootViewController(animated: true)
-
-} else {
-
-    self.navigationController?.popViewController(animated: true)
-
-}
