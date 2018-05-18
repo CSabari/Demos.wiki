@@ -1,3 +1,7 @@
+**Core Data JSON Save**
+
+https://stackoverflow.com/questions/46127502/using-coredata-to-save-json-dictionary
+
 **Coredata Table Load**
 
 https://swiftludus.org/create-a-contacts-manager-using-core-data/
