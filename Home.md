@@ -54,3 +54,7 @@ https://stackoverflow.com/questions/25511945/swift-alert-view-ios8-with-ok-and-c
 **Contact Page**
 
 https://www.dropbox.com/s/m3qj4oqutgf42tq/Coredatatutor.zip?dl=0
+
+**JOSN Swift**
+
+http://www.theappguruz.com/blog/json-parsing-example-swift
