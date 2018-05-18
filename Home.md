@@ -39,3 +39,7 @@ https://shrikar.com/core-data-stack-save-and-fetch-entities/
 https://github.com/jamesrochabrun/CoreDataTutorialPart1Final
 
 https://medium.com/@jamesrochabrun/parsing-json-response-and-save-it-in-coredata-step-by-step-fb58fc6ce16f
+
+**Alert Controller Swift**
+
+https://www.appcoda.com/uialertcontroller-swift-closures-enum/
