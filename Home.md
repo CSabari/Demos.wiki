@@ -1,3 +1,7 @@
+**Coredata Table Load**
+
+https://swiftludus.org/create-a-contacts-manager-using-core-data/
+
 **Swifty JOSN **
 
 https://www.makeschool.com/online-courses/tutorials/json-apis-in-swift-4/parsing-json
