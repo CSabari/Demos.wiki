@@ -49,7 +49,11 @@ https://stackoverflow.com/questions/25511945/swift-alert-view-ios8-with-ok-and-c
 **Popview Controller**
 
 if movetoroot { 
+
     navigationController?.popToRootViewController(animated: true)
+
 } else {
+
     navigationController?.popViewController(animated: true)
+
 }
