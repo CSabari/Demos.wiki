@@ -1,3 +1,8 @@
+**Tableview with Coredata**
+
+https://www.techotopia.com/index.php/An_iOS_8_Swift_Core_Data_Tutorial 
+https://swiftludus.org/create-a-contacts-manager-using-core-data/
+
 **iOS Core Data Forms Store and Find**
 
 Swift: https://www.techotopia.com/index.php/An_iOS_8_Swift_Core_Data_Tutorial
